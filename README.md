@@ -1,0 +1,1 @@
+# smwai-plugin
