@@ -1,0 +1,4 @@
+interface:
+  display_name: "SM 找单词"
+  short_description: "SM 从指定目录下的图片文件中找出英文单词并翻译成中文"
+  default_prompt: "使用 $smfindwords (目录) 来找出英文单词并翻译成中文。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SMWASM 文档更新"
+  short_description: "增量更新 smwasm 方法说明文件与本地文档时间"
+  default_prompt: "使用 $smupdate 更新本地 smwasm 方法说明文件。"

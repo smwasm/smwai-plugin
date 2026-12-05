@@ -1,0 +1,4 @@
+interface:
+  display_name: "SM 制作 PPT"
+  short_description: "SM 根据指定目录下的图片文件内容制作讲稿"
+  default_prompt: "使用 $smmakelecture (目录) 来根据内容制作讲稿。"

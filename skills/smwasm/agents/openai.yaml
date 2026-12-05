@@ -1,0 +1,4 @@
+interface:
+  display_name: "SMWASM 使用"
+  short_description: "使用 SMWASM"
+  default_prompt: "使用 $smwasm 选择或执行 smwasm 方法。"
