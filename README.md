@@ -15,3 +15,9 @@ writable_roots = [
 ]
 network_access = true
 ```
+```
+codex:
+/plugins
+(select) smwasm  
+(select) Install plugin
+```

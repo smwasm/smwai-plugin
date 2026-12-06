@@ -1,7 +1,8 @@
 {
     "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
     "name": "smwasm",
-    "version": "1.0.0",
+    "version": "1.0.3",
     "description": "Multi-language WebAssembly development with smwasm.",
-    "homepage": "https://smwasm.com/"
+    "homepage": "https://smwasm.com/",
+    "mcpServers": "./mcp.json"
 }

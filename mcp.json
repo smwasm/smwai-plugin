@@ -1,1 +1,8 @@
-
+{
+    "mcpServers": {
+        "smw": {
+            "type": "stdio",
+            "command": "native-mcp"
+        }
+    }
+}
