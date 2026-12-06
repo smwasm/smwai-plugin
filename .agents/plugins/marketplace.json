@@ -1,0 +1,20 @@
+{
+  "name": "smwai-plugin",
+  "interface": {
+    "displayName": "smwasm Plugins"
+  },
+  "plugins": [
+    {
+      "name": "smwasm",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
